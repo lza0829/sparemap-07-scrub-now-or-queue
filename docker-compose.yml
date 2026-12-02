@@ -1,0 +1,14 @@
+name: sparemap
+
+services:
+  api:
+    build: ./backend
+    ports: ["12700:12700"]
+    environment:
+      SPAREMAP_DB: /data/sparemap.db
+    volumes:
+      - ./data:/data
+  web:
+    build: ./frontend
+    ports: ["7700:80"]
+    depends_on: [api]
