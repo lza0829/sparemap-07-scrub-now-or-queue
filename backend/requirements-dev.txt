@@ -1,0 +1,2 @@
+# 测试环境依赖（生产依赖见 requirements.txt）
+pytest>=8
